@@ -1,3 +1,6 @@
 ### プラグイン
-[everything-claude-code](https://github.com/affaan-m/everything-claude-code)
-[superpowers](https://github.com/obra/superpowers)
+* [everything-claude-code](https://github.com/affaan-m/everything-claude-code)
+* [superpowers](https://github.com/obra/superpowers)
+
+### 参考記事
+* [Claude Code 公式プラグイン全解説](https://zenn.dev/chmod644/articles/claude-code-plugins-all-59)
