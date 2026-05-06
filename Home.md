@@ -7,3 +7,4 @@
 
 ### MCPサーバー
 * [kintone](https://cybozu.dev/ja/kintone/ai/kintone-mcp-server/)
+* [playwright（自動ブラウザ操作）](https://github.com/microsoft/playwright-mcp)
