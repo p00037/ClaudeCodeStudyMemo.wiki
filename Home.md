@@ -4,3 +4,6 @@
 
 ### 参考記事
 * [Claude Code 公式プラグイン全解説](https://zenn.dev/chmod644/articles/claude-code-plugins-all-59)
+
+### MCPサーバー
+* [kintone](https://cybozu.dev/ja/kintone/ai/kintone-mcp-server/)
